@@ -1,0 +1,11 @@
+{
+  "name": "bhuvi-code-debugger",
+  "version": "1.0.0",
+  "description": "Snyk Code Debugging API for SAP BTP",
+  "license": "ISC",
+  "author": "",
+  "scripts": {
+    "start": "python app.py"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,19 @@
+{
+  "xsappname": "snyk-mcp-app",
+  "tenant-mode": "dedicated",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.display",
+      "description": "Display access"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "Viewer",
+      "description": "View access",
+      "scope-references": [
+        "$XSAPPNAME.display"
+      ]
+    }
+  ]
+}

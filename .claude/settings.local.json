@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where snyk:*)",
+      "Bash(cmd.exe:*)",
+      "Bash(echo:*)",
+      "Bash(npx:*)",
+      "WebSearch",
+      "Bash(cf push:*)",
+      "Bash(cf logs:*)",
+      "Bash(cf app:*)",
+      "Bash(cf routes:*)",
+      "Bash(curl:*)",
+      "Bash(cf set-env:*)",
+      "Bash(cf restage:*)",
+      "Bash(cf restart:*)",
+      "Bash(SNYK_TOKEN=\"snyk_uat.1fcad39e.eyJlIjoxNzgwMjE3OTgxLCJoIjoic255ay5pbyIsImoiOiJBWnl0eHNDanliRnlpbWs1aFJFVkdBIiwicyI6ImJyRi1uc0pKVENHNTdkQ0NkU3Q0ZVEiLCJ0aGQiOiJBQUFBQUFBQUFBQUFBQUFBQUFBQUFBIn0.xa7hzjrOKzAN24dzck7jjHmXDrXRbXp1I4L35wGKALsyt9ZiXAlZz0pKoU0EeXt6cnMLDjJAQcHvAtVfxgC8AA\" curl:*)",
+      "Bash(taskkill:*)"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+
+applications:
+  - name: snyk-mcp-server
+    memory: 512M
+    disk_quota: 1G
+    instances: 1
+    command: gunicorn --bind 0.0.0.0:$PORT snyk_mcp_server.app:app
+    buildpacks:
+      - python_buildpack
+
+    # Environment variables
+    env:
+      PYTHONPATH: .
+      SNYK_TOKEN: ${SNYK_TOKEN}

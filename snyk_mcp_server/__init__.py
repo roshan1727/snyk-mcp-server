@@ -1,0 +1,1 @@
+# Snyk MCP Server Package
